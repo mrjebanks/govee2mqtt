@@ -541,6 +541,7 @@ impl GoveeApiClient {
 struct GetDeviceScenesResponse {
     #[serde(rename = "requestId")]
     pub request_id: String,
+    #[serde(default)]
     pub code: u32,
     #[serde(rename = "msg", default)]
     pub message: Option<String>,
@@ -595,6 +596,7 @@ struct ControlDeviceCapability {
 struct ControlDeviceResponse {
     #[serde(rename = "requestId")]
     pub request_id: String,
+    #[serde(default)]
     pub code: u32,
     #[serde(rename = "msg", default)]
     pub message: Option<String>,
@@ -630,6 +632,7 @@ struct GetDeviceStateRequestPayload {
 struct GetDeviceStateResponse {
     #[serde(rename = "requestId")]
     pub request_id: String,
+    #[serde(default)]
     pub code: u32,
     #[serde(rename = "msg", default)]
     pub message: Option<String>,
