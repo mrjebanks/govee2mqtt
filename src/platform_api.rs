@@ -542,8 +542,8 @@ struct GetDeviceScenesResponse {
     #[serde(rename = "requestId")]
     pub request_id: String,
     pub code: u32,
-    #[serde(rename = "msg")]
-    pub message: String,
+    #[serde(rename = "msg", default)]
+    pub message: Option<String>,
     pub payload: GetDeviceScenesResponsePayload,
 }
 
@@ -596,8 +596,8 @@ struct ControlDeviceResponse {
     #[serde(rename = "requestId")]
     pub request_id: String,
     pub code: u32,
-    #[serde(rename = "msg")]
-    pub message: String,
+    #[serde(rename = "msg", default)]
+    pub message: Option<String>,
 
     pub capability: ControlDeviceResponseCapability,
 }
@@ -631,8 +631,8 @@ struct GetDeviceStateResponse {
     #[serde(rename = "requestId")]
     pub request_id: String,
     pub code: u32,
-    #[serde(rename = "msg")]
-    pub message: String,
+    #[serde(rename = "msg", default)]
+    pub message: Option<String>,
     pub payload: HttpDeviceState,
 }
 
