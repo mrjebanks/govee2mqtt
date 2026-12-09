@@ -21,6 +21,7 @@ on:
       - ".dockerignore"
 
 env:
+  # Fork: images go to the fork owner's registry.
   IMAGE: ghcr.io/mrjebanks/govee2mqtt
 
 jobs:
